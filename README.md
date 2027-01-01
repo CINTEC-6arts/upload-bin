@@ -1,0 +1,2 @@
+# DO NOT COMMIT FILES TO THIS REPO
+This repository is used for ***messaging/signalling purposes via commit messages on empty commits*** only. It is not intended to be used for storing any code or files. Please do not commit any files to this repository.
